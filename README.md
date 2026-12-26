@@ -1,3 +1,19 @@
+# SalvaMedic — Clinic Consultation System
+
+A clinic web app built as my graduation project. Patients book appointments, doctors see their day and their patients' records, and an AI assistant gives quick guidance on symptoms in Egyptian Arabic.
+
+**Stack:** PHP 7.4+, MySQL, JavaScript, HTML5, CSS3. Plain PHP with a small JSON API layer, no framework.
+
+## What's inside
+
+- `index.php` — landing page
+- `pages/` — public pages (about, services, booking, doctors, contact) plus the patient, doctor and admin dashboards behind login
+- `API/` — JSON endpoints for users, doctors, patients, appointments, medical records and the AI diagnosis
+- `css/`, `img/` — styles and assets
+- `consultation3.sql` — database schema with seed data for the doctors table
+
+---
+
 # SalvaMedic - Consultation System
 ## خطوات التشغيل
 
