@@ -4,6 +4,8 @@ A clinic web app built as my graduation project. Patients book appointments, doc
 
 **Stack:** PHP 7.4+, MySQL, JavaScript, HTML5, CSS3. Plain PHP with a small JSON API layer, no framework.
 
+**Live demo (static build, sample data):** https://ahgamal5001-beep.github.io/SalvaMedic-demo/ — the same screens without PHP or MySQL, since GitHub Pages cannot run PHP.
+
 ## What's inside
 
 - `index.php` — landing page
