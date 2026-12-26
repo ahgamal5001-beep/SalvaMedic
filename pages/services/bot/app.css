@@ -1,0 +1,131 @@
+:root {
+  --primary: #2563eb;
+  --secondary: #6c757d;
+  --success: #198754;
+  --danger: #dc3545;
+  --warning: #ffc107;
+  --info: #0dcaf0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f8fafc 0%, #e0e7ff 100%);
+
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.medical-card {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+}
+
+.symptom-input {
+  border: 2px solid #e9ecef;
+  border-radius: 15px;
+  padding: 15px;
+  transition: all 0.3s ease;
+  min-height: 120px;
+  resize: vertical;
+}
+
+.voice-btn {
+  background: linear-gradient(45deg, #0455cec8, #155ae5eb);
+  border: none;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  color: white;
+  font-size: 20px;
+  transition: all 0.3s ease;
+}
+
+.voice-btn.listening {
+  background: linear-gradient(45deg, #35dc7d, #c1ff6b);
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.analyze-btn {
+  background: linear-gradient(45deg, var(--primary), #3275c2);
+  border: none;
+  border-radius: 12px;
+  padding: 12px 30px;
+  font-size: 18px;
+  font-weight: 600;
+  color: white;
+}
+
+.result-card {
+  background: linear-gradient(135deg, #f8f9ff 0%, #e8f4ff 100%);
+  border-left: 5px solid var(--primary);
+  border-radius: 15px;
+  display: none;
+}
+
+
+.emergency-alert {
+  background: linear-gradient(45deg, #ff6b6b, #ff8e53);
+  color: white;
+  border-radius: 15px;
+  display: none;
+}
+.btn-clear{
+  width: 50px;
+  height: 50px;
+}
+.symptom-tag {
+  background: #e3f2fd;
+  color: var(--primary);
+  border-radius: 20px;
+  padding: 5px 15px;
+  margin: 5px;
+  display: inline-block;
+}
+
+.severity-indicator {
+  height: 8px;
+  border-radius: 4px;
+  margin: 5px 0;
+}
+
+.first-aid-card {
+  background: linear-gradient(135deg, #fff3cd 0%, #ffeaa7 100%);
+  border-radius: 10px;
+  padding: 15px;
+  margin: 10px 0;
+}
+
+.timeline {
+  border-left: 3px solid var(--primary);
+  padding-right: 20px;
+}
+
+.timeline-item {
+  margin-bottom: 15px;
+  position: relative;
+}
+
+.timeline-item:before {
+  content: "";
+  position: absolute;
+  right: -26px;
+  top: 5px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--primary);
+}
